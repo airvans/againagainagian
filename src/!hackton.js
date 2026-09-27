@@ -2,6 +2,7 @@ import { funfact, intervene, KeyActions , TVController , Hands} from "./!extorte
 
 let temp = null;
 let intervention = null;
+const GLYPHS = '█▓▒░#@%&$?!/\\<>[]{}=+*~';
 const helper_object = document.getElementById("helper-object")
 const muteagent = document.getElementById("slidecheck")
 const main = document.getElementById("main")
@@ -11,6 +12,8 @@ const channellist = [ `<video src="./finishprod.webm" alt="remake" autoplay mute
 const beautifulhands = document.getElementById("myhand")
 const audio = document.getElementById("audio")
 const makesomenoice = document.querySelectorAll(".makesomenoice");
+const dontclick = document.getElementById("dontclick")
+let canceler = cancelshow()
 
 
 
@@ -90,7 +93,62 @@ makesomenoice.forEach((element) => {
   }
 )
 
+dontclick.addEventListener("click",startheshow)
+
 // function definitions
+
+
+function startheshow(){
+    let timeout = 2000
+    
+    if(showruner.isFinished){
+       showruner.run()
+    }
+
+    canceler(timeout)
+}
+
+var showruner = {
+    isFinished:true,
+    cancelkey:null,
+    run(){
+      this.isFinished = false
+      this.cancelkey = setTimeout(()=>{console.log("done with the show",this); this.isFinished = true;},4000)
+    },
+    stop(){
+      this.isFinished = true;
+      clearTimeout(this.cancelkey)
+    }
+
+}
+
+function cancelshow(func){
+
+  let timer;
+
+  return (timeout)=>{
+    clearTimeout(timer);
+    console.log
+    timer = setTimeout(()=>{ console.log("event canceled keep clicking to maintain");showruner.stop()},timeout)
+  }
+}
+
+function glitchTo(el, html, ms = 700) {
+    el.innerHTML = html;
+    const nodes = [];
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    while (walker.nextNode()) nodes.push([walker.currentNode, walker.currentNode.data]);
+    const t0 = performance.now();
+    clearInterval(el._g);
+    el._g = setInterval(() => {
+      const p = Math.min(1, (performance.now() - t0) / ms);
+      nodes.forEach(([n, s]) => {
+        n.data = [...s].map((c) => (/\s/.test(c) || Math.random() < p ? c : GLYPHS[(Math.random() * GLYPHS.length) | 0])).join('');
+      });
+      if (p >= 1) clearInterval(el._g);
+    }, 45);
+}
+
 
 function temp_intervention(input) {
 
