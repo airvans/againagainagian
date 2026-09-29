@@ -148,6 +148,18 @@
     background: url("./src/assets/svgviewer-output-2.svg") center/contain no-repeat;
   }
 
+   .anchor{
+     anchor-name:--glitch-button;
+  }
+
+  .anchored{
+     position: absolute;
+     position-anchor:--glitch-button;
+     position-area: bottom;
+
+  }
+ 
+
   #slidecheck:checked+#slider {
     background-color: oklch(60.9% 0.126 221.723);
   }
@@ -264,20 +276,19 @@
     </div>
 
     <div id="section-home" style="text-wrap:balance;"
-      class="z-11 h-screen top-0 border-red-600 sticky flex flex-col justify-center text-center text-white/80 ">
+      class="h-screen top-0 border-red-600 sticky flex flex-col justify-center text-center text-white/80 ">
 
       <p class="text-xl md:text-2xl font-extrabold mb-4 ">
         Hi, I'm <span class="lora-111">Evan</span>
       </p>
       <p class="text-4xl md:text-6xl/17 font-extrabold ">I build things for the web</p>
-      <p class="text-sm md:text-lg font-light mt-5 mx-8 md:mx-0 ">
+      <p class="anchor text-sm md:text-lg font-light mt-5 mx-8 md:mx-0 ">
         I'm a full-stack developer, blending logic and artistry to conjure
         <br />
         digital experiences that captivate and inspire
       </p>
-      <button id="dontclick" class=" size-20 mt-8 rounded-full mx-auto cursor-pointer border border-b-4 shadow-2xl text-xs active:border-b">Please dont click</button>
     </div>
-   
+
 
     <div id="scroller"
       class="z-10 h-screen translate-y-3 md:h-300 relative  bg-linear-to-b from-transparent from-30% to-gray-100 to-60% opacity-100">
@@ -328,6 +339,8 @@
     </div>
     <audio id="audio" src="./src/assets/notification-alert-9-331720.mp3" muted></audio>
   </div>
+  <button id="dontclick" class="anchored z-10 text-center size-20 mt-8 rounded-full mx-auto cursor-pointer border border-b-4 shadow-2xl text-white/80 text-xs active:border-b font-[Epilogue]">Please dont click</button>
+
   <script type="module" src="./src/!hackton.js"></script>
   <script type="module" src="./src/!popups.js"></script>
   <!-- Simple Analytics - 100% privacy-first analytics -->
