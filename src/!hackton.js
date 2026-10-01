@@ -29,11 +29,17 @@ const makesomenoice = document.querySelectorAll(".makesomenoice");
 const dontclick = document.getElementById("dontclick");
 const home = document.getElementById("section-home")
 const lines = home.querySelectorAll("p")
+const veil1 = document.getElementById("veil-1")
+const veil2 = document.getElementById("veil-2")
+const veil3 = document.getElementById("veil-3")
+const restore = home.innerHTML
 let canceler = cancelshow();
 const script = [
-  {callback(){console.log("Script started");},},
   {
     callback(){
+      home.classList.add("veil-glitch")
+      veil1.classList.add("veil-line")
+      veil2.classList.add("veil-heavy")
       this.text.forEach((value,index)=>{
             glitchTo(lines[index],value,700)
        })
@@ -77,8 +83,17 @@ const script = [
     text: ["no no no", "NO NO NO NO NO", "no no no no no no no no no"],
     heavy: true,
   },
-  {callback(){console.log("Script ended");},},
+  {callback(){
+      if (!veil3.matches(":popover-open"))veil3.showPopover()
+  },},
 ];
+const restoreline = [
+  `Hi, I'm <span class="lora-111">Evan</span>`,
+  "I build things for the web",
+  `I'm a full-stack developer, blending logic and artistry to conjure
+        <br />
+        digital experiences that captivate and inspire`,
+]
 
 // class invocations
 
@@ -184,11 +199,12 @@ var showruner = {
 
        this.count++;
 
-    }, 1500);
+    }, 1200);
 
   },
   stop() {
     clearInterval(this.cancelkey);
+    restoreall()
     this.count = 0
     this.isFinished = true;
   },
@@ -228,6 +244,23 @@ function glitchTo(el, html, ms = 700) {
     });
     if (p >= 1) clearInterval(el._g);
   }, 45);
+}
+
+function restoreall() {
+
+    if(veil3.matches(":popover-open")){
+      console.log("veil3 popover is open, closing it")
+      veil3.hidePopover()
+    }
+
+    home.classList.remove("veil-glitch")
+    veil1.classList.remove("veil-line")
+    veil2.classList.remove("veil-heavy")
+
+    restoreline.forEach((line, index) => {
+      glitchTo(lines[index], line, 700);
+    });
+
 }
 
 function temp_intervention(input) {
