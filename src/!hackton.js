@@ -31,7 +31,13 @@ const home = document.getElementById("section-home")
 const lines = home.querySelectorAll("p")
 let canceler = cancelshow();
 const script = [
+  {callback(){console.log("Script started");},},
   {
+    callback(){
+      this.text.forEach((value,index)=>{
+            glitchTo(lines[index],value,700)
+       })
+    },
     text: [
       `Hi, I'm Evan`,
       "I bury things under the web",
@@ -39,13 +45,23 @@ const script = [
     ],
   },
   {
+    callback(){
+      this.text.forEach((value,index)=>{
+            glitchTo(lines[index],value,700)
+       })
+    },
     text: [
-      `Hi, I'm not Evan }`,
+      `Hi, I'm not Evan `,
       "I know you're still here",
       "a full-stack haunter, blending code and screams to conjure<br />digital nightmares that never let go",
     ],
   },
   {
+    callback(){
+      this.text.forEach((value,index)=>{
+            glitchTo(lines[index],value,700)
+       })
+    },
     text: [
       `Hi, I'm behind you`,
       "I built this web to keep you",
@@ -53,9 +69,15 @@ const script = [
     ],
   },
   {
+    callback(){
+      this.text.forEach((value,index)=>{
+            glitchTo(lines[index],value,700)
+       })
+    },
     text: ["no no no", "NO NO NO NO NO", "no no no no no no no no no"],
     heavy: true,
   },
+  {callback(){console.log("Script ended");},},
 ];
 
 // class invocations
@@ -153,16 +175,12 @@ var showruner = {
     this.isFinished = false;
     this.cancelkey = setInterval(() => {
 
-       if(this.count >= 3){
-          clearInterval(this.cancelkey);
-          this.isFinished = true;
-          this.count = 0
+       if(this.count >= script.length){
+          this.stop();
           return;
        }
 
-       script[this.count].text.forEach((value,index)=>{
-            glitchTo(lines[index],value,700)
-       })
+       script[this.count].callback();
 
        this.count++;
 
