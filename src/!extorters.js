@@ -104,7 +104,8 @@ export const intervene = {
      "down" : { text : "you ran out of zoom zoom", color : "" , animation_class : "" },
      "up" : { text : "i ran out of zoom zoom", color : "" , animation_class : "" },
      "failure" : { text : "you did click something - but not the right something keep clicking", color : "red" , animation_class : "" },
-     "makesomenoice" :{text:"its an image mate what did you expect....clickable buttons 🫵🤣🤣", color : "" , animation_class : "" }
+     "makesomenoice" :{text:"its an image mate what did you expect....clickable buttons 🫵🤣🤣", color : "" , animation_class : "" },
+     "fix_joke" : {text:"keep clicking.....faster faster faster", color : "" , animation_class : "" },
 }
 
  export const KeyActions = {

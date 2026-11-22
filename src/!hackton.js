@@ -32,6 +32,7 @@ const lines = home.querySelectorAll("p")
 const veil1 = document.getElementById("veil-1")
 const veil2 = document.getElementById("veil-2")
 const veil3 = document.getElementById("veil-3")
+const popups = localStorage.getItem("popups");
 const restore = home.innerHTML
 let canceler = cancelshow();
 const script = [
@@ -94,6 +95,10 @@ const restoreline = [
         <br />
         digital experiences that captivate and inspire`,
 ]
+
+if (popups && popups.length > 0) {
+  dontclick.classList.remove("hidden");
+}
 
 // class invocations
 
