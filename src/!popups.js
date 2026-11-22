@@ -8,10 +8,10 @@ const audio = document.getElementById("audio")
 const muteagent = document.getElementById("slidecheck")
 
 
-
+const isMobile = window.matchMedia('(max-width: 767px)').matches;
 
 const checkedpopup = document
-  .getElementById("item-achievement")
+  .getElementById(isMobile ? "item-achievements" : "item-achievement")
   ?.querySelector("input");
 
 const popups = localStorage.getItem("popups");
