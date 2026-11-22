@@ -32,6 +32,7 @@ const lines = home.querySelectorAll("p")
 const veil1 = document.getElementById("veil-1")
 const veil2 = document.getElementById("veil-2")
 const veil3 = document.getElementById("veil-3")
+const mobile_buttons = document.getElementById("mobile-tv-buttons")
 const popups = localStorage.getItem("popups");
 const restore = home.innerHTML
 let canceler = cancelshow();
@@ -114,6 +115,13 @@ const hands = new Hands(beautifulhands);
 
 muteagent.addEventListener("change", (e) => {
   audio.muted = !e.target.checked;
+});
+
+mobile_buttons.querySelectorAll("button").forEach((button) => {
+  button.addEventListener("click", () => {
+    const action = button.dataset.action;
+    formobile(action)
+  });
 });
 
 document.addEventListener("keydown", (e) => {
@@ -333,4 +341,41 @@ function reset() {
 
   tvcontroller.turnOff();
   helper_object.innerHTML = `<span class="mr-2"> ↓ </span> Scroll down`;
+}
+
+function formobile(action){
+  if (action) {
+    switch (action) {
+      case "up":
+        hands.click("./ezgifup.gif");
+        tvcontroller.zoomUP();
+        break;
+      case "down":
+        hands.click("./ezgifdown.gif");
+        tvcontroller.zoomDOWN();
+        break;
+      case "left":
+        hands.click("./ezgifleft.gif");
+        tvcontroller.channelchanger(-1);
+        break;
+      case "right":
+        hands.click("./ezgifright.gif");
+        tvcontroller.channelchanger(1);
+        break;
+      case "active":
+        hands.click("./ezgifactive.gif");
+        playsound("./tvon.mp3");
+        if (tvcontroller.isON) {
+          tvcontroller.turnOff();
+        } else {
+          tvcontroller.turnON();
+        }
+        break;
+      default:
+        console.log("no action matched");
+        break;
+    }
+  } else {
+    temp_intervention("failure");
+  }
 }
