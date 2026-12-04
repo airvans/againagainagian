@@ -48,8 +48,8 @@ const script = [
     },
     text: [
       `Hi, I'm Evan`,
-      "I bury things under the web",
-      "stop asking",
+      "I hide things under the web",
+      "stop asking questions<br />never questions me<br />respect my authoritah",
     ],
   },
   {
@@ -59,9 +59,9 @@ const script = [
        })
     },
     text: [
-      `Hi, I'm not Evan `,
-      "I know you're still here",
-      "a full-stack haunter, blending code and screams to conjure<br />digital nightmares that never let go",
+      `Hi, I'm not 💨🚚 `,
+      "I know you're still clicking",
+      "Curious little bugger, aren’t you, Not gonna lie it's not worth your time <br /> for the end is just the beginning ",
     ],
   },
   {
@@ -71,9 +71,9 @@ const script = [
        })
     },
     text: [
-      `Hi, I'm behind you`,
-      "I built this web to keep you",
-      "there is no back button<br />there was never a back button",
+      `Hi, I'm still Evan`,
+      "I guess you dont listen",
+      "there is no back button, there was never a back button<br /> maybe the real treasure was the journey all along(Bulls**t)",
     ],
   },
   {
@@ -212,7 +212,7 @@ var showruner = {
 
        this.count++;
 
-    }, 1200);
+    }, 2000);
 
   },
   stop() {
