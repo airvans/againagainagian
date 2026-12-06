@@ -9,3 +9,9 @@
   background-position: center;
   background-repeat: no-repeat;
 }
+
+@custom-variant firefox {
+  @-moz-document url-prefix() {
+    @slot;
+  }
+}
