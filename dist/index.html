@@ -1,37 +1,41 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mobleveldev</title>
-    <meta name="author" content="Evan" />
-    <meta name="description" content="Evan's not-so personal website, showcasing his projects, thoughts, and other weird stuff. Currently under construction" />
-    <meta name="keywords" content="weird, incomplete, under construction, web development, personal website, projects, thoughts, portfolio" />
-    <link rel="canonical" href="https://moblvl.dev/"/>
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="manifest" href="/site.webmanifest">
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mobleveldev</title>
+  <meta name="author" content="Evan" />
+  <meta name="description"
+    content="Evan's not-so personal website, showcasing his projects, thoughts, and other weird stuff. Currently under construction" />
+  <meta name="keywords"
+    content="weird, incomplete, under construction, web development, personal website, projects, thoughts, portfolio" />
+  <link rel="canonical" href="https://moblvl.dev/" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
     href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&family=Jersey+10&family=Lora:ital,wght@1,400..700&display=swap"
     rel="stylesheet" />
- <!-- Open‑Graph / social -->
+  <!-- Open‑Graph / social -->
 
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Mobleveldev – full‑stack web developer" />
-    <meta property="og:description" content="Evan – a pretty weird dude who blends logic and artistry to create web experiences." />
-    <meta property="og:url" content="https://moblvl.dev/" />
-    <meta property="og:image" content="https://moblvl.dev/assets/og-image.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Mobleveldev – full‑stack web developer" />
-    <meta name="twitter:description" content="Evan – a pretty weird dude who
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mobleveldev – full‑stack web developer" />
+  <meta property="og:description"
+    content="Evan – a pretty weird dude who blends logic and artistry to create web experiences." />
+  <meta property="og:url" content="https://moblvl.dev/" />
+  <meta property="og:image" content="https://moblvl.dev/assets/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mobleveldev – full‑stack web developer" />
+  <meta name="twitter:description" content="Evan – a pretty weird dude who
       blends logic and artistry to create web experiences." />
-    <meta name="twitter:image" content="https://moblvl.dev/assets/og-image.png" />
+  <meta name="twitter:image" content="https://moblvl.dev/assets/og-image.png" />
 
-   <!-- optionally JSON‑LD schema.org -->
-    <script type="application/ld+json">
+  <!-- optionally JSON‑LD schema.org -->
+  <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
@@ -44,12 +48,12 @@
       "jobTitle": "Developer"
     }
     </script>
-    <script type="module" crossorigin src="/assets/main-DB_Od64t.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/!popups-DzGlwdoA.js">
-    <link rel="stylesheet" crossorigin href="/assets/!popups-_5If7CXg.css">
-    <link rel="stylesheet" crossorigin href="/assets/style-S3DMpTIS.css">
-  </head>
-  <style>
+  <script type="module" crossorigin src="/assets/main-CPqOpYBz.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/!popups-Bpp2a_KK.js">
+  <link rel="stylesheet" crossorigin href="/assets/!popups-_5If7CXg.css">
+  <link rel="stylesheet" crossorigin href="/assets/style-C5uHyeIb.css">
+</head>
+<style>
   .lora-111 {
     font-family: "Lora", serif;
     font-optical-sizing: auto;
@@ -63,114 +67,89 @@
     font-style: normal;
   }
 
-  #section-home {
-    animation: czyrink auto linear forwards;
-    animation-timeline: scroll();
-    animation-range: 0% 95%;
-    /* transform-origin: center 280px ; in case i change srink to scale*/
-  }
+  @supports (animation-timeline: scroll()) {
+    @media (width >=48rem) {
 
-  #blocker {
-    animation: cloudblocker auto ease-in forwards;
-    animation-timeline: scroll();
-    animation-range: 0% 95%;
-  }
+      #layer-1 {
+        --top-distance: -100px;
+        position: sticky;
+        top: 0;
+        inset: 0;
+        pointer-events: none;
+        will-change: transform;
+        animation: tophold linear both;
+        animation-timeline: scroll();
+      }
 
-  #section-tv {
-    animation: hiddentv auto linear;
-    animation-timeline: scroll();
-  }
+      #layer-2 {
+        inset: 0;
+        pointer-events: none;
+        position: sticky;
+        top: 100%;
+        will-change: transform;
+        animation: topholdv2 ease-in both;
+        animation-timeline: scroll();
+        animation-range: 0% 100%;
+      }
 
-  #tvimage {
-    animation: grow auto linear;
-    animation-timeline: scroll();
-    animation-range: 95% 100%;
-  }
-
-  @supports not (animation-timeline: scroll()) {
-    .simpsons {
-      animation: opening-gag 1s ease-in 1 1s forwards;
-    }
-  }
-
-  @keyframes opening-gag {
-    from {
-      transform: translateY(0px);
     }
 
+  }
+
+
+  @keyframes tophold {
     to {
-      transform: translateY(300px);
+      top: var(--top-distance);
     }
   }
 
-  @keyframes cloudblocker {
-    0% {
-      background-position: top;
-      transform: translateY(300px);
+
+  @keyframes topholdv2 {
+    40% {
+      top: 40%;
     }
 
-    20% {
-      background-position: bottom;
-      transform: translateY(0px);
+    60% {
+      top: -150%;
     }
 
     100% {
-      transform: translateY(-50px);
-      background-position: bottom;
+      top: -150%;
     }
   }
 
-  @keyframes czyrink {
-    0% {}
 
-    10% {
-      border-radius: 20px;
-    }
 
-    100% {
-      height: 0px;
-      width: 0px;
-      top: 280px;
-      border-radius: 50px;
-      background-position: bottom;
+  @media (prefers-reduced-motion: reduce) {
+    .layer {
+      animation: none;
     }
   }
 
-  @keyframes hiddentv {
-    15% {
-      opacity: 0;
-    }
-
-    20% {
-      opacity: 1;
-    }
-
-    100% {
-      opacity: 1;
-    }
+  #mobile-tv-buttons[popover] {
+  transition:
+    display 0.2s allow-discrete,
+    overlay 0.2s allow-discrete;
   }
 
-  @keyframes grow {
-    0% {
-      transform: scale(0, 0);
-      opacity: 1;
-      border-radius: 80px;
-    }
-
-    99% {
-      transform: scale(1, 1);
-      opacity: 1;
-      border-radius: 80px;
-    }
-
-    100% {
-      transform: scale(1, 1);
-      opacity: 1;
-      border-radius: 0px;
-    }
+  #mobile-tv-buttons[popover] .incircle{
+    opacity:0;
+    --angle: calc((sibling-index() * 35deg) + 150deg);
+    transform: rotate(var(--angle)) translate(4em) rotate(calc(-1 * var(--angle)));
+    transition: all 0.2s ease-in-out; 
   }
 
-  /* The switch - the box around the slider */
+  #mobile-tv-buttons[popover]:popover-open .incircle{
+    opacity:1;
+   --angle: calc((sibling-index() * 35deg) + 150deg);
+   transform: rotate(var(--angle)) translate(5em) rotate(calc(-1 * var(--angle)));
+   transition: all 0.3s ease-in-out;
+   @starting-style {
+     transform: rotate(var(--angle)) translate(0em) rotate(calc(-1 * var(--angle)));
+     opacity: 0;
+   }
+ }
+
 
   #slider {
     background-color: #ccc;
@@ -203,6 +182,18 @@
     background: url("data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='utf-8'?%3e%3c!--%20Uploaded%20to:%20SVG%20Repo,%20www.svgrepo.com,%20Generator:%20SVG%20Repo%20Mixer%20Tools%20--%3e%3csvg%20width='800px'%20height='800px'%20viewBox='0%200%2024%2024'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M22%2015L16%209.00001M22%209L16%2015'%20stroke='%231e2939'%20stroke-width='2'%20stroke-linecap='round'/%3e%3cpath%20d='M2%2014.9588L2%209.04123C2%208.46617%202.44772%208%203%208H6.58579C6.851%208%207.10536%207.8903%207.29289%207.69503L10.2929%204.30706C10.9229%203.65112%2012%204.11568%2012%205.04332V18.9567C12%2019.8908%2010.91%2020.3524%2010.2839%2019.6834L7.29437%2016.3145C7.10615%2016.1134%206.84791%2016%206.57824%2016H3C2.44772%2016%202%2015.5338%202%2014.9588Z'%20stroke='%231e2939'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3c/svg%3e") center/contain no-repeat;
   }
 
+  .anchor {
+    anchor-name: --glitch-button;
+  }
+
+  .anchored {
+    position: absolute;
+    position-anchor: --glitch-button;
+    position-area: center center;
+
+  }
+
+
   #slidecheck:checked+#slider {
     background-color: oklch(60.9% 0.126 221.723);
   }
@@ -214,76 +205,310 @@
   #slidecheck:checked~#another::before {
     background: url("data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='utf-8'?%3e%3c!--%20Uploaded%20to:%20SVG%20Repo,%20www.svgrepo.com,%20Generator:%20SVG%20Repo%20Mixer%20Tools%20--%3e%3csvg%20width='800px'%20height='800px'%20viewBox='0%200%2024%2024'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M2%2014.9588L2%209.04123C2%208.46617%202.44772%208%203%208H6.58579C6.851%208%207.10536%207.8903%207.29289%207.69503L10.2929%204.30706C10.9229%203.65112%2012%204.11568%2012%205.04332V18.9567C12%2019.8908%2010.91%2020.3524%2010.2839%2019.6834L7.29437%2016.3145C7.10615%2016.1134%206.84791%2016%206.57824%2016H3C2.44772%2016%202%2015.5338%202%2014.9588Z'%20stroke='%231e2939'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cpath%20d='M16%208.5C17.3333%2010.2778%2017.3333%2013.7222%2016%2015.5'%20stroke='%231e2939'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cpath%20d='M19%205C22.9879%208.80835%2023.0121%2015.2171%2019%2019'%20stroke='%231e2939'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3c/svg%3e") center/contain no-repeat;
   }
+
+  #burgermenu[popover] {
+    clip-path: circle(10% at 100% 0%);
+    transition:
+      clip-path 0.6s ease-in-out,
+      display 0.6s allow-discrete,
+      overlay 0.6s allow-discrete;
+  }
+
+  #burgermenu[popover]:popover-open {
+    clip-path: circle(200% at 100% 0%);
+    transition: clip-path 0.5s ease-in-out;
+
+    @starting-style {
+      clip-path: circle(10% at 100% 0%);
+    }
+  }
+
+  #burgermenu[popover]:popover-open li {
+
+    opacity: 1;
+    transform: translateY(0px);
+    transition: all 0.3s ease-in-out;
+    transition-delay: calc(sibling-index() * 0.1s);
+
+    @starting-style {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+  }
+
+  #burgermenu[popover] li {
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: all 0.2s ease-in-out;
+    transition-delay: calc(sibling-index() * 0.02s);
+  }
+
+  @media (prefers-reduced-motion:no-preference) {
+
+    .veil-line {
+      background: repeating-linear-gradient(0deg, rgba(255, 255, 255, .025) 0, rgba(255, 255, 255, .025) 1px, transparent 1px, transparent 4px);
+    }
+
+    .veil-on {
+      animation: flick 1.7s steps(1) infinite;
+    }
+
+    .veil-glitch {
+      background: radial-gradient(ellipse at center, transparent 35%, rgba(120, 0, 0, .6) 100%);
+    }
+
+    .veil-glitch p {
+      animation: jit .28s steps(2) infinite;
+      text-shadow: 2px 0 #f00, -2px 0 #0ff;
+    }
+
+    .veil-heavy {
+      animation: shake .18s linear infinite;
+    }
+
+    @keyframes flick {
+      0% {
+        opacity: 1
+      }
+
+      12% {
+        opacity: .55
+      }
+
+      14% {
+        opacity: 1
+      }
+
+      52% {
+        opacity: .8
+      }
+
+      55% {
+        opacity: 1
+      }
+
+      83% {
+        opacity: .6
+      }
+
+      85% {
+        opacity: 1
+      }
+    }
+
+    @keyframes jit {
+      0% {
+        transform: translate(0, 0)
+      }
+
+      50% {
+        transform: translate(-3px, 1px) skewX(-2deg)
+      }
+
+      100% {
+        transform: translate(2px, -1px)
+      }
+    }
+
+    @keyframes shake {
+      0% {
+        transform: translate(0, 0)
+      }
+
+      25% {
+        transform: translate(-4px, 3px)
+      }
+
+      50% {
+        transform: translate(3px, -3px)
+      }
+
+      75% {
+        transform: translate(-2px, -2px)
+      }
+
+      100% {
+        transform: translate(0, 0)
+      }
+    }
+  }
 </style>
-  <body>
+<!-- Pure CSS Exit & Entry Animations -->
+
+<body class="bg-white ">
   <div id="tracker" class="absolute left-[50%] -translate-x-[50%] text-sm z-4 opacity-0">
     0%
   </div>
-  <div id="navbar"
-    class="text-gray-800/80 absolute h-9 w-110 bg-white/10 backdrop-blur-md backdrop-grayscale-20 shadow-sm rounded-3xl top-7 left-[50%] -translate-x-[51.6%] z-3 flex justify-between items-center py-1 pl-5 pr-2">
-    <a href="./Ads&thoughts.html">
-      <div id="logo"
-        class="size-6 cursor-default bg-[url(assets/skyman.svg)] bg-center bg-no-repeat bg-contain rotate-10"></div>
-    </a>
-    <ul class="flex gap-5 text-xs font-[Epilogue]">
+  <div id="burgermenu" popover="auto" class="bg-cyan-600 h-full w-full text-white/80  ">
+    <button popovertarget="burgermenu" popovertargetaction="hide"
+      class="absolute size-7 top-3 right-2 cursor-pointer active:scale-95">
+      <svg width="100%" height="100%" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round" />
+      </svg>
+    </button>
+    <ul class="absolute top-[50%] left-[50%] -translate-[50%] text-4xl font-[Epilogue] space-y-6 text-center">
       <li><a href="./" class="hover:text-gray-800">Home</a></li>
       <li>
         <a href="./projects.html" class="hover:text-gray-800">Projects</a>
       </li>
       <li><a href="./changelog.html" class="hover:text-gray-800">Logs</a></li>
     </ul>
-    <label class="switch relative inline-block w-15 h-7">
+  </div>
+  <div id="navbar"
+    class="text-gray-800/80 absolute h-9 w-full max-w-110 md:bg-white/10 md:backdrop-blur-md md:backdrop-grayscale-20 md:shadow-sm rounded-3xl left-[50%] -translate-x-[50%] md:top-7 top-2 z-3 flex justify-between items-center py-1 pl-2 md:pl-5 pr-2 mx-auto">
+    <a href="./Ads&thoughts.html" class="">
+      <div id="logo"
+        class="size-6 cursor-default bg-[url(assets/skyman.svg)] bg-center bg-no-repeat bg-contain rotate-10"></div>
+    </a>
+
+    <div class="hidden md:block">
+      <ul class="flex gap-5 text-xs font-[Epilogue]">
+        <li><a href="./" class="hover:text-gray-800">Home</a></li>
+        <li>
+          <a href="./projects.html" class="hover:text-gray-800">Projects</a>
+        </li>
+        <li><a href="./changelog.html" class="hover:text-gray-800">Logs</a></li>
+      </ul>
+    </div>
+
+    <label class="hidden lg:block switch relative w-15 h-7">
       <input id="slidecheck" type="checkbox" class="opacity-0 w-0 h-0" />
       <span id="slider" class="absolute top-0 left-0 right-0 bottom-0 inset-shadow-sm"></span>
       <div id="another"></div>
     </label>
+    <button popovertarget="burgermenu" class="size-6 md:hidden text-gray-800/70 cursor-pointer active:scale-95"
+      id="hamburger">
+      <svg width="100%" height="100%" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M3 12H21M3 6H21M3 18H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round" />
+      </svg>
+    </button>
   </div>
 
   <div id="helper-object"
-    class="text-center text-gray-800/80 absolute bottom-5 left-[50%] -translate-x-[50%] z-3 text-sm animate-bounce jersey-10-regular">
+    class="text-center text-gray-800/80 absolute md:w-2xl md:-translate-x-1/2 md:left-1/2 bottom-0 md:bottom-5 w-full z-3 text-sm animate-bounce jersey-10-regular">
     <span class="mr-2"> ↓ </span> Scroll down
   </div>
 
-  <div id="main" class="h-screen w-screen bg-gray-100 overflow-y-scroll overflow-clip font-[Epilogue]">
-    <div id="section-home"
-      class="z-1 bg-[url(./assets/background-v3.png)] bg-size-[100vw] bg-position-[bottom_99%_right_50%] h-screen w-full sticky top-0 m-auto overflow-clip">
-      <div id="inner"
-        class="h-screen w-screen flex flex-col justify-center text-center text-white/80 absolute top-[50%] left-[50%] -translate-x-[50%] -translate-y-[50%]">
-        <p class="text-2xl font-extrabold mb-4">
+  <div id="main"
+    class="relative h-screen overflow-y-auto overflow-x-clip bg-[url(assets/background-v3-blank.png)] bg-local bg-cover bg-center font-[Epilogue]">
+
+    <div id="layer-1" class="">
+      <div class="absolute  size-60 md:size-70 bg-[url(assets/pngwing1.png)] top-0 left-0 rotate-180"></div>
+      <div class="absolute  size-60 md:size-70 bg-[url(assets/pngwing1.png)] top-0 right-0 -rotate-90"></div>
+    </div>
+
+    <div id="section-home" style="text-wrap:balance;"
+      class="h-screen top-0 sticky flex flex-col justify-center text-center text-white/80 ">
+      <div class="-translate-y-7 md:translate-y-0">
+        <p class="text-xl md:text-2xl font-extrabold mb-4 ">
           Hi, I'm <span class="lora-111">Evan</span>
         </p>
-        <p class="text-6xl/17 font-extrabold">I build things for the web</p>
-        <p class="text-lg font-light mt-5">
+        <p class="text-4xl md:text-6xl/17 font-extrabold ">I build things for the web</p>
+        <p class="anchor text-sm md:text-lg font-light mt-5 mx-8 md:mx-0 ">
           I'm a full-stack developer, blending logic and artistry to conjure
           <br />
           digital experiences that captivate and inspire
         </p>
       </div>
-      <div id="blocker"
-        class="bg-[url(./assets/cloudblocker.png)] simpsons absolute w-screen h-screen bg-cover top-[50%] -translate-y-[50%] left-[50%] -translate-x-[50%]">
+      <button id="dontclick"
+        class="hidden z-10 -translate-y-5 md:translate-y-0 absolute text-center size-20 left-1/2 transform -translate-x-1/2 mt-75 rounded-full cursor-pointer border border-b-4 shadow-2xl text-white/80 text-xs active:border-b font-[Epilogue] p-0.5 active:scale-90">Click to fix Hero section</button>
+
+
+      <div id="veil-1" class="absolute h-full w-full"></div>
+      <div id="veil-2" class="absolute h-full w-full"></div>
+      <div id="veil-3" popover="auto" class="absolute h-full w-full bg-black"></div>
+    </div>
+
+
+    <div id="scroller"
+      class="z-10 h-screen translate-y-3 md:h-300 relative  bg-linear-to-b from-transparent from-30% to-gray-100 to-60% opacity-100">
+
+      <div id="layer-2" class="layer">
+        <img class="absolute -top-40 md:-top-66 right-0 scale-150 md:scale-none" src="/assets/pngwing6-CYfZW8tI.png" alt="">
+      </div>
+
+      <div id="layer-3" class="layer">
+
+        <img class="absolute hidden -top-20 rotate-35 right-0 scale-70" src="/assets/pngwing6-CYfZW8tI.png" alt="">
+        <img class="absolute -right-10 md:-top-66 md:-right-170 scale-200 md:scale-none" src="/assets/pngwing6-CYfZW8tI.png"
+          alt="">
+        <img class="absolute hidden md:block -top-20 rotate-60 right-0 scale-70" src="/assets/pngwing6-CYfZW8tI.png" alt="">
+
+        <img class="absolute md:-left-60 md:top-0 top-20 -left-20 rotate-y-180 scale-200 md:scale-none"
+          src="/assets/pngwing6-CYfZW8tI.png" alt="">
+        <img class=" absolute hidden md:block md:-top-40 w-full scale-200 md:scale-none"
+          src="/assets/cloudblocker-v4-DR9CpCgK.png" alt="">
+        <img class=" absolute -left-30 md:-left-180 top-40" src="/assets/pngwing2-C_KyRmR9.png" alt="">
+
+        <img class="absolute scale-200 md:scale-none top-70 md:top-90" src="/assets/pngwing8-v2-BWEV1Bqn.png" alt="">
+        <img class="absolute scale-200 md:scale-none top-70 md:top-90 -left-40 md:-left-150"
+          src="/assets/pngwing8-v2-BWEV1Bqn.png" alt="">
+        <img class="absolute scale-200 md:scale-none top-70 md:top-90 -right-40 md:-right-80"
+          src="/assets/pngwing8-v2-BWEV1Bqn.png" alt="">
       </div>
     </div>
 
-    <div id="section-tv" class="h-100 sticky top-25 opacity-0">
-      <div id="tvimage" class="absolute h-55 w-70 left-[50%] -translate-x-[50%] translate-y-18 bg-gray-400 overflow-clip">
-
+    <div id="" class="sticky h-screen
+     bg-gray-100 top-0 ">
+      <div id="section-tv" class="h-100 sticky top-50 md:top-25 opacity-100 ">
+        <div id="tvimage"
+          class="absolute h-45 w-70 left-[50%] -translate-x-[50%] translate-y-18 bg-gray-400 overflow-clip">
+        </div>
+        <img id="oldtv" src="/assets/result-V_h92VB6.png" alt="old_tv" class="w-90 m-auto translate-x-1 opacity-100" />
+        <div class="makesomenoice absolute h-8 w-16 bg-blue-500 right-10 top-24.5 md:right-130 opacity-0"></div>
+        <div class="makesomenoice absolute h-8 w-16 bg-blue-500 right-10 top-33.5 md:right-130 opacity-0"></div>
+        <div class="makesomenoice absolute h-8 w-16 bg-blue-500 right-10 top-42.5 md:right-130 opacity-0"></div>
       </div>
-
-      <img id="oldtv" src="/assets/result-V_h92VB6.png" alt="old_tv" class="h-100 m-auto translate-x-1 opacity-100" />
-      <div class="makesomenoice absolute size-8 bg-blue-500 left-[60%] top-[27.5%] opacity-0"></div>
-      <div class="makesomenoice absolute size-8 bg-blue-500 left-[60%] top-[37.5%] opacity-0"></div>
-      <div class="makesomenoice absolute size-8 bg-blue-500 left-[60%] top-[47.5%] opacity-0"></div>
     </div>
 
-    <div id="scroller" class="h-800 w-1 bg-linear-to-b from-purple-700 to-blue-300 opacity-0"></div>
-
-    <div id="section-hand" class="h-80 w-80 overflow-clip translate-x-[calc(100vw-337px)]">
+    <div id="mobile-tv-buttons" popover="auto"
+      class="anchored -left-30 firefox:-top-18 size-52 bg-transparent -translate-y-15 md:hidden">
+      <div class="size-11 absolute left-1/2 top-1/2 -translate-1/2 ">
+      
+        <button data-action="active" class="incircle absolute size-10 flex items-center justify-center p-2 rounded-full bg-red-400 active:scale-95">
+        <svg width="100%" height="100%" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M12.0001 2V12M18.3601 6.64C19.6185 7.89879 20.4754 9.50244 20.8224 11.2482C21.1694 12.9939 20.991 14.8034 20.3098 16.4478C19.6285 18.0921 18.4749 19.4976 16.9949 20.4864C15.515 21.4752 13.775 22.0029 11.9951 22.0029C10.2152 22.0029 8.47527 21.4752 6.99529 20.4864C5.51532 19.4976 4.36176 18.0921 3.68049 16.4478C2.99921 14.8034 2.82081 12.9939 3.16784 11.2482C3.51487 9.50244 4.37174 7.89879 5.63012 6.64"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+       <button data-action="left" class="incircle absolute size-10 flex items-center justify-center p-2 rounded-full bg-gray-500/80 active:scale-95">
+        <svg width="100%" height="100%" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M19 12H5M5 12L12 19M5 12L12 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" />
+        </svg>
+      </button>
+      <button data-action="up" class="incircle absolute size-10 flex items-center justify-center p-2 rounded-full bg-gray-500/80 active:scale-95">
+        <svg width="100%" height="100%" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" />
+        </svg>
+      </button>
+      <button data-action="down" class="incircle absolute size-10 flex items-center justify-center p-2 rounded-full bg-gray-500/80 active:scale-95">
+        <svg width="100%" height="100%" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+       <button data-action="right" class="incircle absolute size-10 flex items-center justify-center p-2 rounded-full bg-gray-500/80 active:scale-95">
+        <svg width="100%" height="100%" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" />
+        </svg>
+      </button>
+    </div>
+    </div>
+    <button id="section-hand" popovertarget="mobile-tv-buttons"
+      class="relative anchor overflow-clip -translate-y-15 md:translate-y-2 h-50 w-50 md:h-80 md:w-80 float-end border-red-500">
       <img id="myhand" src="/ezgifbase.png" alt="my-beautiful-hands"
-        class="absolute -top-20 -left-5 -rotate-32" />
-    </div>
+        class="absolute -top-23 md:-top-20 -left-5 -rotate-32 " />
+    </button>
     <audio id="audio" src="/assets/notification-alert-9-331720-BvXWsxD1.mp3" muted></audio>
-  </div>
+  </div>
+
   <!-- Simple Analytics - 100% privacy-first analytics -->
-<script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+  <script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
 </body>
+
 </html>
