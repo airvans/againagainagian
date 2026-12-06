@@ -13,35 +13,65 @@
     href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&family=Jersey+10&family=Lora:ital,wght@1,400..700&display=swap"
     rel="stylesheet">
   <title>To-Do List</title>
-  <script type="module" crossorigin src="/assets/!popups-DzGlwdoA.js"></script>
+  <script type="module" crossorigin src="/assets/!popups-Bpp2a_KK.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/!popups-_5If7CXg.css">
-  <link rel="stylesheet" crossorigin href="/assets/style-S3DMpTIS.css">
-  <link rel="stylesheet" crossorigin href="/assets/extra-C_-1LwlH.css">
+  <link rel="stylesheet" crossorigin href="/assets/style-C5uHyeIb.css">
+  <link rel="stylesheet" crossorigin href="/assets/extra-B9GuUktm.css">
 </head>
 
 <body class="bg-gray-100 ">
 
-  <div id="navbar"
-    class="text-gray-800/80 sticky h-9 w-110 bg-white/10 backdrop-blur-md backdrop-grayscale-20 shadow-sm rounded-3xl top-7 left-[50%] -translate-x-[50%] z-3 flex justify-between items-center py-1 pl-5 pr-2">
-    <a href="./Ads&thoughts.html">
+   <div id="burgermenu" popover="auto" class="bg-cyan-600 h-full w-full text-white/80  ">
+    <button popovertarget="burgermenu" popovertargetaction="hide"
+      class="absolute size-7 top-3 right-2 cursor-pointer active:scale-95">
+      <svg width="100%" height="100%" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round" />
+      </svg>
+    </button>
+    <ul class="absolute top-[50%] left-[50%] -translate-[50%] text-4xl font-[Epilogue] space-y-6 text-center">
+      <li><a href="./" class="hover:text-gray-800">Home</a></li>
+      <li>
+        <a href="./projects.html" class="hover:text-gray-800">Projects</a>
+      </li>
+      <li><a href="./changelog.html" class="hover:text-gray-800">Logs</a></li>
+    </ul>
+  </div> 
+
+<div id="navbar"
+    class="text-gray-800/80 sticky h-9 w-full max-w-110 md:bg-white/10 md:backdrop-blur-md md:backdrop-grayscale-20 md:shadow-sm rounded-3xl md:top-7 top-2 z-3 flex justify-between items-center py-1 pl-2 md:pl-5 pr-2 mx-auto">
+    <a href="./Ads&thoughts.html" class="">
       <div id="logo"
         class="size-6 cursor-default bg-[url(assets/skyman.svg)] bg-center bg-no-repeat bg-contain rotate-10"></div>
     </a>
-    <ul class="flex gap-5 text-xs font-[Epilogue]">
-      <li><a href="./" class=" hover:text-gray-800">Home</a></li>
-      <li><a href="./projects.html" class=" hover:text-gray-800">Projects</a></li>
-      <li><a href="./changelog.html" class="hover:text-gray-800">Logs</a></li>
-    </ul>
-    <label class="switch relative inline-block w-15 h-7">
-      <input id="slidecheck" type="checkbox" class="opacity-0 w-0 h-0">
+
+    <div class="hidden md:block">
+      <ul class="flex gap-5 text-xs font-[Epilogue]">
+        <li><a href="./" class="hover:text-gray-800">Home</a></li>
+        <li>
+          <a href="./projects.html" class="hover:text-gray-800">Projects</a>
+        </li>
+        <li><a href="./changelog.html" class="hover:text-gray-800">Logs</a></li>
+      </ul>
+    </div>
+
+    <label class="hidden lg:block switch relative w-15 h-7">
+      <input id="slidecheck" type="checkbox" class="opacity-0 w-0 h-0" />
       <span id="slider" class="absolute top-0 left-0 right-0 bottom-0 inset-shadow-sm"></span>
       <div id="another"></div>
     </label>
+    <button popovertarget="burgermenu" class="size-6 md:hidden text-gray-800/70 cursor-pointer active:scale-95"
+      id="hamburger">
+      <svg width="100%" height="100%" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M3 12H21M3 6H21M3 18H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round" />
+      </svg>
+    </button>
   </div>
   <!-------------------------------- main content ----------------------->
 
-  <div class="h-120 w-300 mt-18 mx-auto rounded-2xl overflow-clip">
-    <video autoplay muted playsinline class="-translate-y-25">
+  <div class="md:h-120 max-w-300 h-screen -mt-9 md:mt-18 mx-auto  md:rounded-2xl overflow-clip">
+    <video autoplay muted playsinline class="-translate-y-25 not-md:w-full not-md:h-full not-md:object-cover">
       <source 
         src="/assets/test2-DGMRLyH_.webm" 
         type="video/webm">
@@ -53,15 +83,15 @@
 
  
 
-  <div class="mx-auto w-300 mt-8 mb-2 flex justify-center">
+  <div class="-translate-y-30 md:translate-y-0 mx-auto max-w-300 mt-8 mb-2 flex flex-col md:flex-row justify-center">
 
-    <div id="sidebar" class="w-50 h-100 bg bg-cyan-600/90 sticky top-20 rounded-lg p-1">
+    <div id="sidebar" class="hidden md:block md:w-50 md:h-100 bg bg-cyan-600/90 sticky top-0 md:top-20 md:rounded-lg p-1">
 
-      <div class="h-11 w-full  bg-white/20 rounded-t-md flex items-center mb-1 pl-3">
+      <div class="h-11 w-full  bg-white/20 rounded-t-md flex items-center justify-center md:justify-start mb-1 pl-3">
         <span class="font-[Epilogue] font-semibold text-2xl text-gray-100">FILTERS</span>
       </div>
 
-      <div id="filterslist" class="w-full h-90 flex flex-col gap-1 text-gray-100">
+      <div id="filterslist" class="w-full md:h-90 flex flex-col gap-1 text-gray-100">
         <button
           class="w-full  active:scale-97 hover:bg-white/20 rounded-sm py-2 text-sm  font-medium text-left pl-3">IT-SELF</button>
         <button
@@ -72,7 +102,7 @@
 
     </div>
 
-    <div id="issueslist" class="w-250 rounded-2xl p-2 mb-9.5">
+    <div id="issueslist" class="md:w-250 rounded-2xl p-2 mb-9.5">
 
       <div id="issue-group" class="mb-15">
 
@@ -85,42 +115,42 @@
         <div id="item-container" class="bg-cyan-600/20 rounded-xs">
 
           <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80 ">
+            <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80 ">
             <section class="">
               <p class="font-semibold text-gray-800">Add micro-interactions</p>
               <p class="text-xs text-gray-600">Add small popping or movement animations to pages and elements</p>
             </section>
           </div>
           <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80 ">
+            <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80 ">
             <section class="">
               <p class="font-semibold text-gray-800">Add tagging to items</p>
               <p class="text-xs text-gray-600">Add tags for each item in the issues list, like "to-do", "definitely not"</p>
             </section>
           </div>
            <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled checked class="size-6 accent-cyan-600/80 ">
+            <input type="checkbox" name="" id="" disabled checked class="size-6 shrink-0 accent-cyan-600/80 ">
             <section class="">
               <p class="font-semibold text-gray-800">Images do not display</p>
               <p class="text-xs text-gray-600">fix cannot display images</p>
             </section>
           </div>
             <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80 ">
+            <input type="checkbox" name="" id="" disabled checked class="size-6 shrink-0 accent-cyan-600/80 ">
             <section class="">
               <p class="font-semibold text-gray-800">Make an error page</p>
               <p class="text-xs text-gray-600">Create a 'page not found' that will be navigated to in case of an error</p>
             </section>
           </div>
           <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled checked class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" disabled checked class="size-6 shrink-0 accent-cyan-600/80">
             <section>
               <p class="font-semibold text-gray-800">Create and place videos for intro</p>
               <p class="text-xs text-gray-600">For pages with space for an intro video, create one and add it</p>
             </section>
           </div>
            <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
             <section>
               <p class="font-semibold text-gray-800">Make the contact or report issue form work</p>
               <p class="text-xs text-gray-600">Contact or report issue should send a request</p>
@@ -128,7 +158,7 @@
           </div>
 
           <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
             <section>
               <p class="font-semibold text-gray-800">Connect mute button to audio</p>
               <p class="text-xs text-gray-600">Mute button should toggle all audio on and off</p>
@@ -136,7 +166,7 @@
           </div>
 
           <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
             <section>
               <p class="font-semibold text-gray-800">Add failure audio</p>
               <p class="text-xs text-gray-600">Like in TV error click play the sound</p>
@@ -144,23 +174,23 @@
           </div>
 
            <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
             <section>
               <p class="font-semibold text-gray-800">The clouds are trash </p>
-              <p class="text-xs text-gray-600">Change them 🙏🙏🙏🙏🙏</p>
+              <p class="text-xs text-gray-600">A bit better now but still need to change them (plan out next time)</p>
             </section>
           </div>
 
 
           <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
             <section>
-              <p class="font-semibold text-gray-800">Change name on home page</p>
-              <p class="text-xs text-gray-600">Change the 'Evan' name on the home page to 💨🚚; get it, like 'air + van'</p>
+              <p class="font-semibold text-gray-800">Change name on home page (not doing)</p>
+              <p class="text-xs text-gray-600 line-through">Change the 'Evan' name on the home page to 💨🚚; get it, like 'air + van'</p>
             </section>
           </div>
           <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
             <section>
               <p class="font-semibold text-gray-800">Make the filter side nav work</p>
               <p class="text-xs text-gray-600">add code to make the filter side nav work so that, when clicked, it goes to the related
@@ -168,43 +198,43 @@
             </section>
           </div>
           <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
             <section>
               <p class="font-semibold text-gray-800">Make issue list dynamic</p>
               <p class="text-xs text-gray-600">use a db or something to pull the list of issues/tasks for the log page</p>
             </section>
           </div>
           <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
             <section>
               <p class="font-semibold text-gray-800">Add more button to issues/task</p>
               <p class="text-xs text-gray-600">add a way for more details to be viewed for each item - make it visible on hover</p>
             </section>
           </div>
           <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
             <section>
-              <p class="font-semibold text-gray-800">Try view transitions</p>
-              <p class="text-xs text-gray-600">check out using view transitions for things like more details or view expanding
+              <p class="font-semibold text-gray-800">Try view transitions (not doing)</p>
+              <p class="text-xs text-gray-600 line-through">(checked out) Try using view transitions for things like more details or view expanding
               </p>
             </section>
           </div>
           <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
             <section>
               <p class="font-semibold text-gray-800">Make site responsive</p>
               <p class="text-xs text-gray-600">make the site responsive for all screen sizes; it literally breaks my heart when I inspect</p>
             </section>
           </div>
            <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
             <section>
               <p class="font-semibold text-gray-800">Fix Footer</p>
               <p class="text-xs text-gray-600">that thing be floating on larger screens</p>
             </section>
           </div>
            <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
             <section>
               <p class="font-semibold text-gray-800">Add opacity check for inspector </p>
               <p class="text-xs text-gray-600">add a check for 100% opacity before granting inspector; nah, too lazy </p>
@@ -212,7 +242,7 @@
           </div>
 
           <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
             <section>
               <p class="font-semibold text-gray-800">Pseudo 3D for TV on home</p>
               <p class="text-xs text-gray-600">change the image on home to kinda be a 3D object </p>
@@ -220,7 +250,7 @@
           </div>
 
           <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" disabled checked class="size-6 shrink-0 accent-cyan-600/80">
             <section>
               <p class="font-semibold text-gray-800">Fix centering in general</p>
               <p class="text-xs text-gray-600">fix all the places that I am pretending are centered - "scroll up", "navbar in homepage", others</p>
@@ -228,15 +258,23 @@
           </div>
 
           <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
             <section>
               <p class="font-semibold text-gray-800">Color & Theme</p>
               <p class="text-xs text-gray-600">Do I want this? Maybe change later</p>
             </section>
           </div>
 
-          <div id="item-achievement" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80">
+          <div id="item-achievement" class="not-[md|lg]:hidden md:flex flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
+            <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
+            <section>
+              <p class="font-semibold text-gray-800">Check for achievement</p>
+              <p class="text-xs text-gray-600">Check this for an achievement</p>
+            </section>
+          </div>
+          
+          <div id="item-achievements" class="md:hidden flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
+            <input type="checkbox" name="" id="" class="size-6 shrink-0 accent-cyan-600/80">
             <section>
               <p class="font-semibold text-gray-800">Check for achievement</p>
               <p class="text-xs text-gray-600">Check this for an achievement</p>
@@ -244,7 +282,7 @@
           </div>
 
           <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
             <section>
               <p class="font-semibold text-gray-800">More sounds and fix </p>
               <p class="text-xs text-gray-600">on multi-click the sound breaks; add more sounds, otherwise the mute button becomes
@@ -253,7 +291,7 @@
           </div>
 
           <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled checked class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" disabled checked class="size-6 shrink-0 accent-cyan-600/80">
             <section>
               <p class="font-semibold text-gray-800">Add "him" to video</p>
               <p class="text-xs text-gray-600">the goal was to add a "him" to the video; just do that</p>
@@ -261,7 +299,7 @@
           </div>
 
           <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" checked disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" checked disabled class="size-6 shrink-0 accent-cyan-600/80">
             <section>
               <p class="font-semibold text-gray-800">Make buttons clickable </p>
               <p class="text-xs text-gray-600">generally make the buttons clickable or go somewhere or worse just add
@@ -270,24 +308,24 @@
           </div>
 
            <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
             <section>
-              <p class="font-semibold text-gray-800">Add the remove me achievement </p>
-              <p class="text-xs text-gray-600">at the moment, I don't think this will work yet</p>
+              <p class="font-semibold text-gray-800">Add the remove me achievement (not doing)</p>
+              <p class="text-xs text-gray-600 line-through">at the moment, I don't think this will work yet</p>
             </section>
           </div>
 
              <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
             <section>
-              <p class="font-semibold text-gray-800">Add flip section achievement</p>
-              <p class="text-xs text-gray-600">doing cleanup; no time yet</p>
+              <p class="font-semibold text-gray-800">Add flip section achievement (not doing)</p>
+              <p class="text-xs text-gray-600 line-through">doing cleanup; no time yet</p>
             </section>
           </div>
 
 
           <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
             <section>
               <p class="font-semibold text-gray-800">Idle links and buttons</p>
               <p class="text-xs text-gray-600">guess this hasn't been brought up before</p>
@@ -295,7 +333,7 @@
           </div>
 
           <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" checked disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" checked disabled class="size-6 shrink-0 accent-cyan-600/80">
             <section>
               <p class="font-semibold text-gray-800">More content for TV (basic)</p>
               <p class="text-xs text-gray-600">Add lots more content to TV</p>
@@ -303,7 +341,7 @@
           </div>
 
            <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
             <section>
               <p class="font-semibold text-gray-800">Expand TV content</p>
               <p class="text-xs text-gray-600">Add lots more content to TV</p>
@@ -311,14 +349,87 @@
           </div>
 
           <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" checked disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" checked disabled class="size-6 shrink-0 accent-cyan-600/80">
             <section>
               <p class="font-semibold text-gray-800">More Skyman</p>
               <p class="text-xs text-gray-600">add Skyman in random places with random poses</p>
             </section>
           </div>
-        </div>
 
+          <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
+           <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
+            <section>
+              <p class="font-semibold text-gray-800">Darkening the red in show</p>
+              <p class="text-xs text-gray-600">Try to darken/spread the red color as the show progresses</p>
+            </section>
+          </div>
+
+          <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
+           <input type="checkbox" name="" id="" disabled checked class="size-6 shrink-0 accent-cyan-600/80">
+            <section>
+              <p class="font-semibold text-gray-800">Adjust achievements for small screens (basic)</p>
+              <p class="text-xs text-gray-600">Modify the achievements to be more accessible on smaller displays</p>
+            </section>
+          </div>
+
+          <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
+           <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
+            <section>
+              <p class="font-semibold text-gray-800">Change default tv control text for small screens</p>
+              <p class="text-xs text-gray-600">Modify the text for TV controls to be different on smaller displays</p>
+            </section>
+          </div>
+
+           <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
+           <input type="checkbox" name="" id="" disabled checked class="size-6 shrink-0 accent-cyan-600/80">
+            <section>
+              <p class="font-semibold text-gray-800">Fix Hand edge issue </p>
+              <p class="text-xs text-gray-600">Resolve the issue where the hand is not on the edge</p>
+            </section>
+          </div>
+
+          <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
+           <input type="checkbox" name="" id="" disabled checked class="size-6 shrink-0 accent-cyan-600/80">
+            <section>
+              <p class="font-semibold text-gray-800">Console messages </p>
+              <p class="text-xs text-gray-600">Remove it</p>
+            </section>
+          </div>
+
+           <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
+           <input type="checkbox" name="" id="" disabled checked class="size-6 shrink-0 accent-cyan-600/80">
+            <section>
+              <p class="font-semibold text-gray-800">Check Buttons on TV </p>
+              <p class="text-xs text-gray-600">Verify that all buttons on the TV are functioning correctly</p>
+            </section>
+          </div>
+
+          <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
+           <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
+            <section>
+              <p class="font-semibold text-gray-800">Modify Logs and project video </p>
+              <p class="text-xs text-gray-600">change the logs and project video for small screens</p>
+            </section>
+          </div>
+
+           <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
+           <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
+            <section>
+              <p class="font-semibold text-gray-800">Change the TV</p>
+              <p class="text-xs text-gray-600">Replace the old TV with a new one</p>
+            </section>
+          </div>
+
+          <div id="item" class="flex items-center gap-5 p-1  pl-3 border-b border-white/20 hover:border-white">
+           <input type="checkbox" name="" id="" disabled checked class="size-6 shrink-0 accent-cyan-600/80">
+            <section>
+              <p class="font-semibold text-gray-800">Update index hero section</p>
+              <p class="text-xs text-gray-600">add a button that has to be clicked continuously for at least 10-30 seconds to fix it (if any achievement is earned)</p>
+            </section>
+          </div>
+
+          
+        </div>
       </div>
 
       <div id="issue-group" class="mb-15">
@@ -332,14 +443,14 @@
         <div id="item-container" class="bg-cyan-600/20 rounded-xs">
 
           <div id="item" class="flex items-center gap-5 p-1 pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
             <section>
               <p class="font-semibold text-gray-800">Sketch-up samples</p>
               <p class="text-xs text-gray-600">draw up some samples to map out the idea</p>
             </section>
           </div>
           <div id="item" class="flex items-center gap-5 p-1 pl-3 border-b border-white/20 hover:border-white">
-            <input type="checkbox" name="" id="" disabled class="size-6 accent-cyan-600/80">
+            <input type="checkbox" name="" id="" disabled class="size-6 shrink-0 accent-cyan-600/80">
             <section>
               <p class="font-semibold text-gray-800">Start</p>
               <p class="text-xs text-gray-600">try tools and start implementing</p>
@@ -362,19 +473,30 @@
 
 
   <!-------------------------------- main content ----------------------->
-  <footer
-    class="font-[Epilogue] w-300 mx-auto mb-2 bg-cyan-600 rounded-b-lg p-2 pb-0 flex justify-between items-end overflow-clip overflow-y-clip">
-    <p class="text-9xl font-extrabold translate-y-13 text-gray-100 tracking-tight">THE END</p>
-    <section class="text-right pb-2 align-bottom text-xs text-white/70 relative">
+<footer class="font-[Epilogue] w-full max-w-300 mx-auto md:mb-2 bg-cyan-600 md:rounded-b-lg p-2 pb-0 md:flex justify-between items-end overflow-clip overflow-y-clip">
+  <div>
+    <div class="absolute translate-y-7 md:translate-y-3 ml-0.5">
+      <a href="https://www.simpleanalytics.com?referral=qefuf&utm_source=moblvl.dev&utm_content=badge" referrerpolicy="origin" target="_blank">
+  <svg width="168" height="40" viewBox="0 0 210 50" role="img">
+    <title>Simple Analytics: 100% privacy friendly</title>
+    <rect x="0.5" y="0.5" width="209" height="49" rx="2.5" fill="transparent" stroke="#ffffff" stroke-width="1" />
+    <path fill="#ffffff" d="M11 27h5v14h-5zm12-9h5v23h-5zm12-8h5v31h-5z" />
+    <path fill="#ffffff" transform="scale(.1)" d="M529 186v-75h-2l-14 28h-13l19-37h23v84zm60 1c-22-1-32-11-32-33-1-25-1-55 32-54 34 1 33 28 32 54 0 22-10 32-32 33m0-11c13-1 19-8 19-22 1-16 5-42-19-43-23 0-20 28-19 43 0 14 6 21 19 22m77 11c-21-1-31-11-32-33 0-25-1-55 32-54 34 1 33 28 32 54 0 22-10 32-32 33m0-11c13-1 20-8 20-22 0-16 4-42-20-43-23 0-19 28-19 43 0 14 6 21 19 22m56 11-8-6 66-81 8 6zm52 0c-26-2-26-38 0-38 25 0 26 36 0 38m0-8c13-3 12-21 0-21-13 0-13 18 0 21m-46-41c-27-2-26-37 0-38 25 0 26 36 0 38m0-8c12-1 13-21 0-21s-13 19 0 21m108 56v-84c7 0 32-3 44 1 20 8 22 38 3 47-10 5-24 3-34 3v33zm13-44c4 0 18 1 25-1 11-4 12-21 2-26-7-3-22-2-27-2zm59 44v-84c7 0 34-3 46 1 21 7 21 33 3 42v2c17 2 10 30 10 39h-13c0-39 6-33-33-33v33zm13-45c4 0 20 1 27-1 12-4 12-22 1-26-8-2-24-1-28-1zm63 45v-84h13v84zm48 0-24-84h14l20 76h2l20-76h14l-24 84zm45 0 24-84h23l24 84h-14l-5-20h-33l-6 20zm22-32h27l-13-44h-2zm90 33c-20-1-33-13-33-34-1-22-2-48 26-52 7-2 14-1 21 1 12 5 18 17 18 30h-13c0-23-31-29-38-8-3 9-1 23-1 30 0 28 39 30 39 0h13c0 22-11 32-32 33m66-1c0-51 5-22-29-84h14l20 38h2l20-38h15c-34 62-29 33-29 84zm81 0v-84h52v11h-39v25h36v11h-35v37zm65 0v-84c7 0 33-3 46 1 21 7 20 33 3 42v2c17 2 10 30 10 39h-13c0-39 6-33-33-33v33zm13-45c4 0 20 1 27-1 11-4 11-22 0-26-7-2-24-1-27-1zm63 45v-84h13v84zm30 0v-84h53v11h-40v25h37v11h-37v25h41v12zm67 0v-84h25l23 75h2v-75h13v84h-25l-23-76h-2v76zm77 0v-12h11v-61h-11v-11c32 0 68-7 69 34 1 55-19 50-69 50m25-12c31 0 31-9 30-39 0-21-13-21-30-21zm58 12v-84h13v72h41v12zm73 0c0-51 5-22-29-84h14l21 38h1l21-38h14c-34 62-29 33-29 84zM551 398c-33-1-51-16-51-50h20c0 7 0 15 5 21 13 18 54 16 55-10 1-33-93-12-76-72 11-37 75-36 90-3 3 8 3 16 3 25h-20c0-6 0-12-2-18-9-20-55-18-51 9 3 24 59 15 73 43 3 7 4 14 3 21-3 25-27 34-49 34m72-2v-94h19v94zm9-107c-18-1-17-26 0-26 18 0 19 25 0 26m39 107v-94h20v11h3c12-19 40-16 50 3h4c10-18 38-22 52-4s6 80 6 84h-19v-61c-1-11-8-18-18-18-14 0-20 11-20 23v56h-20v-61c0-11-7-18-18-18-13 0-20 11-20 23v56zm163 38V302h20v14h3c7-12 18-17 31-17 54 1 60 88 10 99-16 3-31-2-41-15h-3v51zm49-53c42-3 38-65 0-64-38 0-41 61 0 64m73 15V263h20v133zm92 2c-21-1-39-10-45-30-21-67 66-95 86-40 3 8 3 17 3 26h-72c4 31 39 38 54 11l16 8c-10 17-23 25-42 26Zm-27-59h52c-6-31-46-30-52 0m131 57 38-133h36l38 133h-21l-9-32h-52l-9 32zm35-51h42l-20-70h-3zm95 51v-94h20v14h3c6-11 17-15 29-16 50 0 37 67 37 96h-20v-55c0-14-8-24-22-24-38 0-27 59-27 79zm146 2c-41-1-45-46-18-55 16-5 32-3 48-3 0-5 0-9-2-14-7-17-35-13-41 7l-18-6c3-8 6-15 13-20 16-12 45-11 59 4 15 17 1 65 11 68 3 1 7 0 10 0v17c-10 0-30 3-30-14h-2c-8 12-16 15-30 16m3-16c17-1 27-10 27-27-7 0-28-2-38 2-16 8-5 24 11 25m78 14V263h20v133zm60 38v-17h52c10 0 5-22 5-35h-3c-7 11-16 15-29 16-50 0-37-68-37-96h19v55c0 14 9 24 23 24 38-1 27-59 27-79h20v113c0 11-8 19-19 19zm141-38c-11-1-19-7-19-19v-58h-26v-17h26v-31h20v31h28v17h-28v55c0 10 22 5 25 5v17zm52 0v-94h19v94zm10-107c-19-1-17-27 0-26 18 1 18 25 0 26m82 109c-20-1-39-9-46-30-22-68 74-98 92-32l-19 4c-9-37-57-27-56 10 2 36 48 44 56 8l19 5c-8 24-20 34-46 35m107 0c-23-1-38-8-44-32l18-4c2 4 3 9 6 12 8 10 40 14 40-4-1-22-68-6-59-49 6-28 51-27 67-9 5 5 5 7 8 14l-19 5c-6-23-41-19-37-2 4 19 60 4 59 40 0 9-3 16-10 22-9 6-19 7-29 7" />
+  </svg>
+</a>
+      </div>
+    <p class="text-6xl w-30 md:w-auto  md:text-9xl font-extrabold translate-y-20 md:translate-y-13 text-gray-100 tracking-tight">THE END</p>
+  </div>
+  <section class="text-right pb-2 align-bottom text-xs text-white/70 relative">
       <div class="absolute border-t w-16 -top-4.5 right-0"></div>
-      <div class="absolute border-t w-305 -top-17 -left-235"></div>
-      <img src="/assets/skyman-sit-Uel_GeU8.svg" alt="" class="size-7 absolute -top-9 right-0">
+      <div class="absolute border-t w-355 -top-27 md:-top-17 -left-235"></div>
+      <img src="/assets/skyman-sit-C2gpf0Py.svg" alt="" class="size-7 absolute -top-9 right-0">
       <p>Made by mobleveldev</p>
-      <p><a href="mailto:quickserv54@gmail.com?subject=Just%20a%20quick%20question" class="hover:text-gray-50" target="_blank">Contact Me</a> <a href="mailto:quickserv54@gmail.com?subject=Report%20Issue:%20fix%20this" class="hover:text-gray-50" target="_blank">. Report Issue</a>
-        <a href="https://tenor.com/search/cat-gifs" class="hover:text-gray-50">. Meow</a></p>
-      <p>Copyright © 2026. All rights belong to the creator.</p>
-    </section>
-  </footer>
+      <p><a href="mailto:quickserv54@gmail.com?subject=Just%20a%20quick%20question" class="hover:text-gray-50" target="_blank">Contact Me</a> <a href="mailto:quickserv54@gmail.com?subject=Report%20Issue:%20fix%20this" class="hover:text-gray-50" target="_blank">. Report Issue</a> <a href="https://tenor.com/search/cat-gifs" class="hover:text-gray-50" target="_blank">. Meow</a></p>
+      <P><span>Copyright © 2026.</span><span class="hidden md:inline"> All rights belong to the creator.</span></P>
+  </section>  
+
+</footer>
 
   <!-- Simple Analytics - 100% privacy-first analytics -->
 <script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
